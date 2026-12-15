@@ -235,7 +235,7 @@ pub fn report(items: &[Item], c: &Cycle, org: &str, now: DateTime<Utc>) -> Strin
             Kind::Mcp => "MCP connections",
             Kind::Share => "Share links",
         };
-        s += &format!("## {title}\n\n| decision | name | detail | findings | note |\n|---|---|---|---|---|\n", k.label());
+        s += &format!("## {title}\n\n| decision | name | detail | findings | note |\n|---|---|---|---|---|\n");
         for i in rows {
             let e = c.entries.get(&i.key);
             let d = if i.inert {
